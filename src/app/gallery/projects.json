@@ -1633,6 +1633,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "jaychandrawrites-ai-lvef-prediction-app",
+    "projectName": "LVEF Screen",
+    "demoUrl": "https://jaychandrawrites-ai.github.io/LVEF-prediction-app/",
+    "codeUrl": "https://github.com/jaychandrawrites-ai/LVEF-prediction-app",
+    "githubUsername": "jaychandrawrites-ai",
+    "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
     "recordId": "jonahb344-ai-kindred",
     "projectName": "Kindred",
     "demoUrl": "https://kindred.smartlights.lol",

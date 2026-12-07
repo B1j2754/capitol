@@ -1633,6 +1633,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+  "recordId": "michaelkamau-dev-bridgestl",
+  "projectName": "Bridge STL",
+  "demoUrl": "https://michaelkamau-dev.github.io/BridgeSTL/",
+  "codeUrl": "https://github.com/michaelkamau-dev/BridgeSTL",
+  "githubUsername": "michaelkamau-dev",
+  "imageSrc": "/gallery/placeholder.svg"
+  },
+  {
     "recordId": "jaychandrawrites-ai-lvef-prediction-app",
     "projectName": "LVEF Screen",
     "demoUrl": "https://jaychandrawrites-ai.github.io/LVEF-prediction-app/",

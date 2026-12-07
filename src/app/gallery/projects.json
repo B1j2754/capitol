@@ -1633,6 +1633,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "daveneuroresearch-del-motormind", 
+    "projectName": "MotorMind", 
+    "demoUrl": "https://www.youtube.com/watch?v=HTSukJsmGYg", 
+    "codeUrl": "https://github.com/daveneuroresearch-del/MotorMind", 
+    "githubUsername": "daveneuroresearch-del", 
+    "imageSrc": "/gallery/placeholder.svg",
+  },
+  {
     "recordId": "jasperwchen-domapus",
     "projectName": "Domapus",
     "demoUrl": "https://jasperwchen.github.io/Domapus/",

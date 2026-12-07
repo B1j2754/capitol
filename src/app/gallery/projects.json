@@ -1632,6 +1632,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "prajwai-streetwise",
+    "projectName": "StreetWise",
+    "demoUrl": "https://streetwise-cac.vercel.app",
+    "codeUrl": "https://github.com/mt-shemmy/StreetWise",
+    "githubUsername": "PrajwaI",
+    "imageSrc": "/gallery/screenshots/prajwai-streetwise.webp"
+  },
+  {
     "recordId": "TheBannanaToldMe-quantum-dice",
     "projectName": "Quantum Dice",
     "demoUrl": "https://quantum-dice-uqfeel88g6hwdrjpqkk82x.streamlit.app/",

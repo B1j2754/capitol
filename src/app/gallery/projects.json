@@ -1632,6 +1632,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "wub796-gridevac-ai",
+    "projectName": "GridEvac AI",
+    "demoUrl": "https://grid-evac-ai.vercel.app",
+    "codeUrl": "https://github.com/Wub796/GridEvac-AI",
+    "githubUsername": "Wub796",
+    "imageSrc": "/gallery/screenshots/wub796-gridevac-ai.webp"
+  },
+  {
     "recordId": "uanirudh-conceptlens",
     "projectName": "ConceptLens",
     "demoUrl": "https://anirudhaarin.vercel.app/",

@@ -1630,8 +1630,7 @@
     "codeUrl": "https://github.com/studyloops37238/mediTrack",
     "githubUsername": "studyloops37238",
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
-  }
-,
+  },
   {
     "recordId": "mirandachen0711-eng-foodrescue-link",
     "projectName": "FoodRescue Link",
@@ -1639,5 +1638,51 @@
     "codeUrl": "https://github.com/mirandachen0711-eng/FoodRescue-Link",
     "githubUsername": "mirandachen0711-eng",
     "imageSrc": "/gallery/screenshots/foodrescue-cover.jpg"
-  }
+  },
+  {
+    "recordId": "kailey_liou_screens_shots",
+    "projectName": "Screens + Shots",
+    "demoUrl": "https://apps.apple.com/us/app/screens-shots/id6755749446",
+    "codeUrl": "https://github.com/KaileyLiou/My-App",
+    "githubUsername": "KaileyLiou",
+    "imageSrc": "/gallery/screenshots/rectKuxZpcCoVLjLR.webp"
+  },
+    "recordId": "CloudedCoder189-research-mentor-finder",
+    "projectName": "Research Mentor Finder",
+    "demoUrl": "https://researchmentorfinder.org",
+    "codeUrl": "https://github.com/CloudedCoder189/research-mentor-finder",
+    "githubUsername": "CloudedCoder189",
+    "imageSrc": "/gallery/screenshots/CloudedCoder189-research-mentor-finder.webp"
+  },
+  {
+    "recordId": "robot3-trackcognitastudy",
+    "projectName": "Cognita Study",
+    "demoUrl": "https://cognitastudy.me",
+    "codeUrl": "https://github.com/robot3-track/cognita-clean",
+    "githubUsername": "robot3-track",
+    "imageSrc": "/gallery/placeholder.svg"
+  },
+    "recordId": "TheSalzu-hotshot",
+    "projectName": "Hotshot",
+    "demoUrl": "https://www.roblox.com/games/104118534154255",
+    "codeUrl": "https://github.com/TheSalzu/Hotshot-OpenSource",
+    "githubUsername": "TheSalzu",
+    "imageSrc": "/gallery/screenshots/TheSalzu-hotshot.webp"
+  }, 
+  {
+    "recordId": "hipernit-wildfireready",
+    "projectName": "WildfireReady",
+    "demoUrl": "https://wildfireready.expo.app/",
+    "codeUrl": "https://github.com/Hipernit/wildfireready",
+    "githubUsername": "Hipernit",
+    "imageSrc": "/gallery/screenshots/hipernit-wildfireready.webp"
+  },
+  {
+  "recordId": "lyonmathprep-repquest",
+  "projectName": "RepQuest",
+  "demoUrl": "https://lyonmathprep.github.io/repquest/",
+  "codeUrl": "https://github.com/LyonMathPrep/repquest",
+  "githubUsername": "LyonMathPrep",
+  "imageSrc": "/gallery/placeholder.svg"
+}
 ]

@@ -1633,12 +1633,20 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
-  "recordId": "michaelkamau-dev-bridgestl",
-  "projectName": "Bridge STL",
-  "demoUrl": "https://michaelkamau-dev.github.io/BridgeSTL/",
-  "codeUrl": "https://github.com/michaelkamau-dev/BridgeSTL",
-  "githubUsername": "michaelkamau-dev",
-  "imageSrc": "/gallery/placeholder.svg"
+    "recordId": "sbdevz-briefcase-pocket-lawyer",
+    "projectName": "Briefcase Pocket Lawyer",
+    "demoUrl": "https://briefcase-woad.vercel.app/",
+    "codeUrl": "https://github.com/SBdevz/Briefcase-Pocket-Lawyer",
+    "githubUsername": "SBdevz",
+    "imageSrc": "/gallery/screenshots/sbdevz-briefcase-pocket-lawyer.webp"
+  },
+  {
+    "recordId": "michaelkamau-dev-bridgestl",
+    "projectName": "Bridge STL",
+    "demoUrl": "https://michaelkamau-dev.github.io/BridgeSTL/",
+    "codeUrl": "https://github.com/michaelkamau-dev/BridgeSTL",
+    "githubUsername": "michaelkamau-dev",
+    "imageSrc": "/gallery/placeholder.svg"
   },
   {
     "recordId": "jaychandrawrites-ai-lvef-prediction-app",

@@ -1632,6 +1632,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "jiayangc1-clear-ahead",
+    "projectName": "Clear Ahead",
+    "demoUrl": "https://clearahead.lekangji.cc",
+    "codeUrl": "https://github.com/jiayangc1/ClearAhead",
+    "githubUsername": "jiayangc1",
+    "imageSrc": "/gallery/screenshots/jiayangc1-clear-ahead.webp"
+  },
+  {
     "recordId": "mirandachen0711-eng-foodrescue-link",
     "projectName": "FoodRescue Link",
     "demoUrl": "https://foodrescuelink.org",
@@ -1647,6 +1655,7 @@
     "githubUsername": "KaileyLiou",
     "imageSrc": "/gallery/screenshots/rectKuxZpcCoVLjLR.webp"
   },
+  {
     "recordId": "CloudedCoder189-research-mentor-finder",
     "projectName": "Research Mentor Finder",
     "demoUrl": "https://researchmentorfinder.org",

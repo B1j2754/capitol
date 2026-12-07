@@ -1633,6 +1633,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "interminh-venture-academy-v2",
+    "projectName": "Venture Academy",
+    "demoUrl": "https://ventureacademytutors.org",
+    "codeUrl": "https://github.com/Interminh/venture-academy-v2",
+    "githubUsername": "Interminh",
+    "imageSrc": "/gallery/screenshots/interminh-venture-academy-v2.webp"
+  },
+  {
     "recordId": "sbdevz-briefcase-pocket-lawyer",
     "projectName": "Briefcase Pocket Lawyer",
     "demoUrl": "https://briefcase-woad.vercel.app/",

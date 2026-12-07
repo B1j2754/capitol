@@ -1632,6 +1632,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "troubador456-bitewise",
+    "projectName": "Bitewise",
+    "demoUrl": null,
+    "codeUrl": "https://github.com/Troubador456/Bitewise",
+    "githubUsername": "Troubador456",
+    "imageSrc": "/gallery/screenshots/troubador456-bitewise.webp"
+  },
+  {
     "recordId": "realpkim-gif-radiant",
     "projectName": "Radiant",
     "demoUrl": "https://realpkim-gif.github.io/X-ray.web/Radiant.dc.html",

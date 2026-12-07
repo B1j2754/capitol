@@ -1640,6 +1640,14 @@
     "imageSrc": "/gallery/screenshots/ezgif-1d970f5a8f547dcb.webp"
   },
   {
+    "recordId": "Osaydj-desksignal",
+    "projectName": "DeskSignal",
+    "demoUrl": "https://desksignal-business-analytics.streamlit.app/",
+    "codeUrl": "https://github.com/Osaydj/DeskSignal",
+    "githubUsername": "Osaydj",
+    "imageSrc": "/gallery/screenshots/Osaydj-desksignal.webp"
+  },
+  {
     "recordId": "ary5272-bottlezero",
     "projectName": "BottleZero",
     "demoUrl": "https://bottlezero.vercel.app",

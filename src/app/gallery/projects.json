@@ -1632,6 +1632,13 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+  "recordId": "snog1105-hackproof",
+  "projectName": "HackProof",
+  "demoUrl": "https://hackproof-tau.vercel.app/",
+  "codeUrl": "https://github.com/snog1105/Cybersecurity-Educational-Website",
+  "githubUsername": "snog1105",
+  },
+  {
     "recordId": "sadiehertzig-facade",
     "projectName": "FACADE",
     "demoUrl": "https://facadephotoshield.com",

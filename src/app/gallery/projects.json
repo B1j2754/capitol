@@ -1623,6 +1623,7 @@
     "githubUsername": "AdharshVaradh",
     "imageSrc": "/gallery/screenshots/recF008JWSeNQT7OU.webp"
   },
+  
   {
     "recordId": "recGMWzedvoALJ3Wb",
     "projectName": "Meditrack",
@@ -1638,6 +1639,30 @@
     "codeUrl": "https://github.com/daveneuroresearch-del/MotorMind", 
     "githubUsername": "daveneuroresearch-del", 
     "imageSrc": "/gallery/placeholder.svg",
+  },
+  {
+    "recordId": "jasperwchen-domapus",
+    "projectName": "Domapus",
+    "demoUrl": "https://jasperwchen.github.io/Domapus/",
+    "codeUrl": "https://github.com/jasperwchen/Domapus",
+    "githubUsername": "jasperwchen",
+    "imageSrc": "/gallery/screenshots/jasperwchen-domapus.webp"
+  },
+  {
+    "recordId": "aksharabharath-marketkey",
+    "projectName": "MarketKey",
+    "demoUrl": "https://marketkey-one.vercel.app/",
+    "codeUrl": "https://github.com/aksharabharath/MarketKey",
+    "githubUsername": "aksharabharath",
+    "imageSrc": "/gallery/screenshots/aksharabharath-marketkey.webp"
+  },
+  {
+      "recordId": "",
+    "projectName": "Meditrack",
+    "demoUrl": "ttps://amna8977.github.io/sunsmart",
+    "codeUrl": "https://github.com/amna8977/sunsmart",
+    "githubUsername": "amna8977",
+    "imageSrc": ""
   },
   {
     "recordId": "volostrs-orbit",

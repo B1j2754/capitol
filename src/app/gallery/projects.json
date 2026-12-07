@@ -1632,6 +1632,14 @@
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
   {
+    "recordId": "uanirudh-conceptlens",
+    "projectName": "ConceptLens",
+    "demoUrl": "https://anirudhaarin.vercel.app/",
+    "codeUrl": "https://github.com/UAnirudh/CongressionalAppChallenge",
+    "githubUsername": "UAnirudh",
+    "imageSrc": "/gallery/screenshots/uanirudh-conceptlens.webp"
+  },
+  {
     "recordId": "parvbansal09-futurevitals",
     "projectName": "FutureVitals",
     "demoUrl": "https://parvbansal09.github.io/FutureVitals/",
